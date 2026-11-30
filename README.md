@@ -8,7 +8,7 @@
 
 🎓 MSc Software Engineering student at **TU Wien**, Vienna <br>
 💼 Full-Stack Developer <br>
-🌍 Based in **Vienna, Austria** <br>
+🌍 Based in **Austria** <br>
 ⚡ I build end-to-end web applications that solve real problems and scale with the team <br>
 📫 Reach me at **dkabashi.tech@gmail.com**
 
